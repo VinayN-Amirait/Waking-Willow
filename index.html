@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" data-font-scale="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waking Willow Wellness — Meaningful Movement for Senior Living Communities</title>
+  <meta name="description" content="Adaptive movement, music, breathwork, and mindfulness programs for Independent Living, Assisted Living, and Memory Care communities across Colorado. Founded by Stephanie Udell, E-RYT." />
+  <meta property="og:title" content="Waking Willow Wellness — Movement that Moves the Body, Mind and Soul" />
+  <meta property="og:description" content="Meaningful movement for every resident, every ability. Enrich. Engage. Encourage." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2F4F2F" />
+  <link rel="icon" type="image/png" href="assets/waking-willow-favicon.png" />
+
+  <!-- Exact brochure typography: Lora (serif) & Nunito Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" id="brand-home-link" aria-label="Waking Willow Wellness Home">
+        <img src="assets/waking-willow-logo.webp" alt="Waking Willow Wellness emblem" width="44" height="44" />
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__name">Waking Willow</span>
+          <span class="brand-wordmark__sub">Wellness</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#promise">Our Promise</a></li>
+          <li><a href="#approach">Whole Soul</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#founder">Founder</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="text-scale" role="group" aria-label="Adjust text size">
+          <button type="button" class="text-scale__btn is-active" id="scale-md" data-scale="md" aria-pressed="true" title="Standard text size">A</button>
+          <button type="button" class="text-scale__btn" id="scale-lg" data-scale="lg" aria-pressed="false" title="Larger text size">A+</button>
+          <button type="button" class="text-scale__btn" id="scale-xl" data-scale="xl" aria-pressed="false" title="Extra large text size">A++</button>
+        </div>
+
+        <a href="#contact" class="btn btn--primary btn--small" id="nav-inquire-btn">
+          Let’s Talk
+          <span class="inquiry-count is-empty" id="nav-inquiry-count" aria-live="polite">0</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#story">Our Story</a>
+    <a href="#promise">The Waking Willow Promise</a>
+    <a href="#approach">The Whole Soul Approach</a>
+    <a href="#experiences">Signature Experiences</a>
+    <a href="#workshops">Specialized Workshops</a>
+    <a href="#founder">Meet the Founder</a>
+    <div class="mobile-nav__footer">
+      <a href="#contact" class="btn btn--primary">Let’s Talk About Your Community</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- ================================================================
+         HERO SECTION
+         ================================================================ -->
+    <section class="hero" id="top">
+      <!-- Handcrafted swaying willow frond silhouettes -->
+      <svg class="hero-frond-left" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M-10 8 C58 24, 118 58, 178 134" stroke="#6E8B5F" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M36 22 C44 68, 42 126, 32 184" stroke="#7C9A66" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M78 40 C86 92, 82 152, 68 214" stroke="#7C9A66" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M122 72 C126 122, 116 172, 102 228" stroke="#7C9A66" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M158 110 C158 148, 148 186, 136 222" stroke="#7C9A66" stroke-width="1" stroke-linecap="round"/>
+        <!-- Graceful willow leaves -->
+        <ellipse cx="32" cy="58" rx="4.5" ry="15" transform="rotate(-14 32 58)" fill="#7C9A66"/>
+        <ellipse cx="44" cy="96" rx="4" ry="16" transform="rotate(14 44 96)" fill="#96AF82"/>
+        <ellipse cx="29" cy="134" rx="4" ry="15" transform="rotate(-16 29 134)" fill="#6E8B5F"/>
+        <ellipse cx="36" cy="170" rx="3.5" ry="13" transform="rotate(8 36 170)" fill="#8CA676"/>
+        <ellipse cx="74" cy="74" rx="4.5" ry="16" transform="rotate(-12 74 74)" fill="#8CA676"/>
+        <ellipse cx="86" cy="118" rx="4.2" ry="16" transform="rotate(15 86 118)" fill="#6E8B5F"/>
+        <ellipse cx="73" cy="158" rx="4" ry="15" transform="rotate(-15 73 158)" fill="#7C9A66"/>
+        <ellipse cx="70" cy="196" rx="3.4" ry="13" transform="rotate(10 70 196)" fill="#A1B68E"/>
+        <ellipse cx="117" cy="106" rx="4" ry="15" transform="rotate(-12 117 106)" fill="#7C9A66"/>
+        <ellipse cx="126" cy="148" rx="3.8" ry="14" transform="rotate(16 126 148)" fill="#96AF82"/>
+        <ellipse cx="109" cy="186" rx="3.5" ry="14" transform="rotate(-14 109 186)" fill="#6E8B5F"/>
+        <ellipse cx="152" cy="142" rx="3.6" ry="14" transform="rotate(-12 152 142)" fill="#8CA676"/>
+        <ellipse cx="150" cy="180" rx="3.2" ry="13" transform="rotate(14 150 180)" fill="#7C9A66"/>
+      </svg>
+
+      <svg class="hero-frond-right" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M-10 12 C56 26, 114 60, 174 128" stroke="#6E8B5F" stroke-width="2" stroke-linecap="round"/>
+        <path d="M48 28 C54 78, 50 132, 38 188" stroke="#7C9A66" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M96 52 C102 102, 96 154, 82 210" stroke="#7C9A66" stroke-width="1.1" stroke-linecap="round"/>
+        <ellipse cx="44" cy="64" rx="4" ry="15" transform="rotate(-14 44 64)" fill="#8CA676"/>
+        <ellipse cx="55" cy="112" rx="4" ry="15" transform="rotate(16 55 112)" fill="#6E8B5F"/>
+        <ellipse cx="40" cy="154" rx="3.6" ry="14" transform="rotate(-14 40 154)" fill="#7C9A66"/>
+        <ellipse cx="92" cy="88" rx="4" ry="15" transform="rotate(-10 92 88)" fill="#7C9A66"/>
+        <ellipse cx="101" cy="134" rx="3.8" ry="14" transform="rotate(15 101 134)" fill="#96AF82"/>
+        <ellipse cx="86" cy="176" rx="3.4" ry="13" transform="rotate(-14 86 176)" fill="#6E8B5F"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">For Senior Living Communities</p>
+          <h1 class="display-title hero-title">Meaningful movement for every resident, every ability.</h1>
+          <p class="hero-triad">Enrich. Engage. Encourage.</p>
+          <p class="hero-summary">
+            Adaptive movement, familiar music, breathwork, and mindful connection — thoughtfully crafted to meet every resident right where they are across Colorado senior living communities.
+          </p>
+          <div class="hero-ctas">
+            <a href="#experiences" class="btn btn--primary" id="hero-explore-btn">Explore Seven Experiences</a>
+            <a href="#story" class="btn btn--outline" id="hero-story-btn">Why We Wake the Willow</a>
+          </div>
+          <div class="hero-audience" aria-label="Communities served">
+            <span>Independent &amp; Assisted Living</span>
+            <span class="hero-audience__dot" aria-hidden="true"></span>
+            <span>Memory Care</span>
+            <span class="hero-audience__dot" aria-hidden="true"></span>
+            <span>Colorado</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="medallion-aura">
+            <img
+              src="assets/waking-willow-logo.webp"
+              alt="Waking Willow Wellness — Movement that Moves the Body, Mind and Soul"
+              class="medallion-img"
+              width="420"
+              height="417"
+            />
+            <span class="medallion-caption">30+ Years of Teaching · E-RYT</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rolling Foothills & Rising Sun Horizon Divider (echoes brochure logo) -->
+    <div class="hills-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 112" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="1030" cy="70" r="36" fill="#F0C778" opacity="0.58"/>
+        <path d="M0,78 C240,34 460,96 720,62 C980,28 1190,74 1440,46 L1440,112 L0,112 Z" fill="#C9D6BB" opacity="0.48"/>
+        <path d="M0,66 C260,104 520,26 840,68 C1110,104 1280,52 1440,70 L1440,112 L0,112 Z" fill="#E3E9D8" opacity="0.72"/>
+        <path d="M0,88 C320,58 640,108 980,78 C1190,60 1320,86 1440,82 L1440,112 L0,112 Z" fill="#F4EFE0"/>
+      </svg>
+    </div>
+
+    <!-- ================================================================
+         OUR STORY — "Why we wake the willow"
+         ================================================================ -->
+    <section class="story-section" id="story">
+      <div class="container story-grid">
+        <div class="reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title">Why we wake the willow</h2>
+          <p class="story-intro">
+            Again and again, founder Stephanie Udell walked into rooms where residents seemed quiet, hesitant or far away.
+          </p>
+
+          <div class="story-poetic" aria-label="Story vignette">
+            <p>Then the music began.</p>
+            <p>A foot started tapping.</p>
+            <p>A hand reached into the air.</p>
+            <p>Someone recognized a familiar melody.</p>
+            <p>A smile appeared. Laughter filled the room.</p>
+          </div>
+
+          <p class="story-closing">
+            Week by week, trust grew, confidence returned, and a movement class became a community.
+          </p>
+        </div>
+
+        <aside class="story-aside reveal reveal-delay-1">
+          <figure class="quote-card" style="margin: 0;">
+            <!-- Brochure 5-petal sage & golden sprout emblem -->
+            <svg class="quote-card__sprout" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M32 39 C32 25, 32 16, 32 5 C25 14, 24 26, 32 39 Z" fill="#D19A3E"/>
+              <path d="M31 38 C21 30, 17 20, 17 11 C25 16, 29 26, 31 38 Z" fill="#DFB059"/>
+              <path d="M33 38 C43 30, 47 20, 47 11 C39 16, 35 26, 33 38 Z" fill="#DFB059"/>
+              <path d="M30 39 C18 39, 9 32, 4 22 C16 22, 26 28, 30 39 Z" fill="#7C9A66"/>
+              <path d="M34 39 C46 39, 55 32, 60 22 C48 22, 38 28, 34 39 Z" fill="#7C9A66"/>
+            </svg>
+            <blockquote>
+              “There is a part of the human spirit that keeps seeking expression, regardless of age or ability. Sometimes it simply needs an invitation.”
+            </blockquote>
+            <figcaption>Waking Willow Wellness</figcaption>
+          </figure>
+
+          <!-- Interactive Mindful Moment / Breathing Reset -->
+          <div class="breath-card" aria-label="Interactive mindful breathing pause">
+            <div class="breath-orb-wrap">
+              <div class="breath-orb" id="breath-orb" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 21 C16 14, 16 8, 16 3 C12 9, 12 15, 16 21 Z" fill="#2F4F2F" opacity="0.65"/>
+                  <path d="M15 21 C9 20, 5 15, 3 9 C9 10, 13 14, 15 21 Z" fill="#2F4F2F" opacity="0.5"/>
+                  <path d="M17 21 C23 20, 27 15, 29 9 C23 10, 19 14, 17 21 Z" fill="#2F4F2F" opacity="0.5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="breath-copy">
+              <p class="breath-copy__label">A Gentle Invitation</p>
+              <h3 class="breath-copy__title">Take a 3-Breath Willow Pause</h3>
+              <p class="breath-copy__status" id="breath-status" aria-live="polite">Inhale softly for 4 · Hold 2 · Exhale 6.</p>
+              <button type="button" class="btn btn--outline btn--small" id="breath-toggle-btn">Begin Pause</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         THE WAKING WILLOW PROMISE — "Rooted in compassion"
+         ================================================================ -->
+    <section class="promise-section" id="promise">
+      <div class="container-narrow reveal">
+        <div class="sprig-header" aria-hidden="true">
+          <span class="sprig-line"></span>
+          <svg width="36" height="24" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 39 C32 25, 32 16, 32 5 C25 14, 24 26, 32 39 Z" fill="#D19A3E"/>
+            <path d="M30 39 C18 39, 9 32, 4 22 C16 22, 26 28, 30 39 Z" fill="#7C9A66"/>
+            <path d="M34 39 C46 39, 55 32, 60 22 C48 22, 38 28, 34 39 Z" fill="#7C9A66"/>
+          </svg>
+          <span class="sprig-line"></span>
+        </div>
+
+        <p class="eyebrow">Rooted in Compassion</p>
+        <h2 class="section-title">The Waking Willow Promise</h2>
+
+        <div class="promise-grid">
+          <div class="promise-item">
+            <svg class="leaf-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.5 4.5C12 4.5 6.5 8.8 5 16.5c-.3 1.4.8 2.6 2.2 2.3 7.7-1.5 12-7 12.3-14.3Z"/>
+              <path d="M5.5 18.5 15 9" stroke="#FBF7EE" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span>Every class is created with intention.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="leaf-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.5 4.5C12 4.5 6.5 8.8 5 16.5c-.3 1.4.8 2.6 2.2 2.3 7.7-1.5 12-7 12.3-14.3Z"/>
+              <path d="M5.5 18.5 15 9" stroke="#FBF7EE" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span>Every participant is welcomed with compassion.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="leaf-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.5 4.5C12 4.5 6.5 8.8 5 16.5c-.3 1.4.8 2.6 2.2 2.3 7.7-1.5 12-7 12.3-14.3Z"/>
+              <path d="M5.5 18.5 15 9" stroke="#FBF7EE" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span>Every ability is honored.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="leaf-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.5 4.5C12 4.5 6.5 8.8 5 16.5c-.3 1.4.8 2.6 2.2 2.3 7.7-1.5 12-7 12.3-14.3Z"/>
+              <path d="M5.5 18.5 15 9" stroke="#FBF7EE" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span>Every movement has meaning.</span>
+          </div>
+        </div>
+
+        <p class="promise-reflection">
+          Like the willow, we believe there is strength in flexibility, resilience in adaptation, and beauty in bending without losing our roots.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         THE WHOLE SOUL APPROACH — "Not limitations. Possibilities."
+         ================================================================ -->
+    <section class="approach-section" id="approach">
+      <div class="container">
+        <div class="approach-top reveal">
+          <div>
+            <p class="eyebrow">The Whole Soul Approach</p>
+            <h2 class="section-title" style="margin-bottom: 0;">Not limitations.<br />Possibilities.</h2>
+          </div>
+          <p class="section-lead">
+            Refined over 30+ years of teaching, our approach honors the whole person. Every class is shaped around the people in the room and weaves together six nourishing threads:
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal reveal-delay-1">
+          <article class="pillar-item">
+            <h3>Movement &amp; Mobility</h3>
+            <p>Strength, balance, flexibility, stability</p>
+          </article>
+          <article class="pillar-item">
+            <h3>Mind &amp; Memory</h3>
+            <p>Recall, focus, sequencing, senses</p>
+          </article>
+          <article class="pillar-item">
+            <h3>Music &amp; Rhythm</h3>
+            <p>Curated songs that spark memory and joy</p>
+          </article>
+          <article class="pillar-item">
+            <h3>Mindfulness &amp; Calm</h3>
+            <p>Breathwork, relaxation, grounding</p>
+          </article>
+          <article class="pillar-item">
+            <h3>Play &amp; Creative Expression</h3>
+            <p>Imagination, storytelling, laughter</p>
+          </article>
+          <article class="pillar-item">
+            <h3>Connection &amp; Community</h3>
+            <p>Belonging, encouragement, shared moments</p>
+          </article>
+        </div>
+
+        <!-- Interactive Adaptation Explorer -->
+        <div class="adaptation-box reveal reveal-delay-2">
+          <div class="adaptation-header">
+            <h3>How one class welcomes every body</h3>
+            <div class="adaptation-tabs" role="tablist" aria-label="Mobility and setting options">
+              <button type="button" class="adapt-tab is-active" id="adapt-seated" role="tab" aria-selected="true" data-adapt="seated">Seated</button>
+              <button type="button" class="adapt-tab" id="adapt-standing" role="tab" aria-selected="false" data-adapt="standing">Standing</button>
+              <button type="button" class="adapt-tab" id="adapt-walker" role="tab" aria-selected="false" data-adapt="walker">Walker</button>
+              <button type="button" class="adapt-tab" id="adapt-wheelchair" role="tab" aria-selected="false" data-adapt="wheelchair">Wheelchair</button>
+            </div>
+          </div>
+
+          <div class="adaptation-panel" id="adaptation-panel" role="tabpanel" aria-live="polite">
+            <div>
+              <p class="adaptation-panel__desc" id="adapt-desc">
+                Fully supported chair-based movement opens the chest, strengthens the core, and keeps joints supple — welcoming residents to move freely without worry about balance or fatigue.
+              </p>
+              <div class="adaptation-tags" id="adapt-tags">
+                <span class="adaptation-tag">Spinal Mobility</span>
+                <span class="adaptation-tag">Breath &amp; Posture</span>
+                <span class="adaptation-tag">Safe &amp; Grounded</span>
+              </div>
+            </div>
+            <div class="adaptation-note" id="adapt-note">
+              “Adapted for physical, cognitive and sensory needs — every seated reach, tap, or breath counts.”
+            </div>
+          </div>
+        </div>
+
+        <p class="approach-mantra reveal">We don’t teach to correct. We teach to connect.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SIGNATURE EXPERIENCES — "Seven ways to move together"
+         ================================================================ -->
+    <section class="experiences-section" id="experiences">
+      <div class="container">
+        <div class="experiences-header reveal">
+          <div>
+            <p class="eyebrow">Signature Experiences</p>
+            <h2 class="section-title" style="margin-bottom: 0.45rem;">Seven ways to move together</h2>
+            <p class="section-lead">Select any experience to preview a sample session flow, or add favorites directly to your community inquiry list.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter signature experiences">
+          <button type="button" class="filter-btn is-active" data-filter="all" id="filter-all">All Experiences (7)</button>
+          <button type="button" class="filter-btn" data-filter="music" id="filter-music">Music &amp; Joy</button>
+          <button type="button" class="filter-btn" data-filter="calm" id="filter-calm">Calm &amp; Breath</button>
+          <button type="button" class="filter-btn" data-filter="strength" id="filter-strength">Strength &amp; Balance</button>
+          <button type="button" class="filter-btn" data-filter="cognitive" id="filter-cognitive">Memory &amp; Play</button>
+        </div>
+
+        <div class="experiences-grid" id="experiences-grid">
+          <!-- Populated cleanly & enhanced via script.js (fallback markup also present for SEO/no-JS) -->
+          <article class="exp-card" data-id="movement-melodies" data-cats="music strength">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">01</span>
+              <span class="exp-card__cat">Music &amp; Joy</span>
+            </div>
+            <h3>Movement &amp; Melodies</h3>
+            <p>Rhythm instruments, light weights and familiar songs.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="movement-melodies">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Movement &amp; Melodies">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="bend-balance-breathe" data-cats="calm strength">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">02</span>
+              <span class="exp-card__cat">Calm &amp; Breath</span>
+            </div>
+            <h3>Bend, Balance &amp; Breathe</h3>
+            <p>Gentle stretching, breathwork and calm.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="bend-balance-breathe">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Bend, Balance &amp; Breathe">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="beats-balance" data-cats="music strength">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">03</span>
+              <span class="exp-card__cat">Music &amp; Joy</span>
+            </div>
+            <h3>Beats &amp; Balance</h3>
+            <p>Dance-inspired flow for coordination and confidence.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="beats-balance">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Beats &amp; Balance">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="tunes-tales" data-cats="music cognitive">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">04</span>
+              <span class="exp-card__cat">Memory &amp; Play</span>
+            </div>
+            <h3>Tunes &amp; Tales</h3>
+            <p>Songs, stories and conversation that spark memory.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="tunes-tales">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Tunes &amp; Tales">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="movement-meditation" data-cats="calm">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">05</span>
+              <span class="exp-card__cat">Calm &amp; Breath</span>
+            </div>
+            <h3>Movement &amp; Meditation</h3>
+            <p>Tai chi–inspired movement, imagery and rest.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="movement-meditation">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Movement &amp; Meditation">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="movement-makers" data-cats="strength">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">06</span>
+              <span class="exp-card__cat">Strength &amp; Balance</span>
+            </div>
+            <h3>Movement Makers</h3>
+            <p>Functional strength for everyday living.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="movement-makers">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Movement Makers">+ Add to inquiry</button>
+            </div>
+          </article>
+
+          <article class="exp-card" data-id="focus-feel-flow" data-cats="cognitive music">
+            <div class="exp-card__meta">
+              <span class="exp-card__num">07</span>
+              <span class="exp-card__cat">Memory &amp; Play</span>
+            </div>
+            <h3>Focus, Feel &amp; Flow</h3>
+            <p>Playful games that engage body and mind.</p>
+            <div class="exp-card__actions">
+              <button type="button" class="link-btn" data-open-drawer="focus-feel-flow">Class outline →</button>
+              <button type="button" class="add-chip-btn" data-toggle-program="Focus, Feel &amp; Flow">+ Add to inquiry</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Specialized Workshops (Ochre-bordered brochure callout) -->
+        <div class="workshops-callout reveal" id="workshops">
+          <p class="eyebrow" style="margin-bottom: 0.35rem;">Specialized Workshops</p>
+          <p style="margin: 0; color: var(--ink-muted); max-width: 62ch;">
+            Focused, empowering sessions designed specifically for residents moving with assistive devices — celebrating capability, posture, and ease.
+          </p>
+
+          <div class="workshops-grid">
+            <article class="workshop-item">
+              <h3>Walker Workshop</h3>
+              <p>Posture, transitions and steadier, more confident steps.</p>
+              <div class="workshop-item__footer">
+                <button type="button" class="link-btn" data-open-drawer="walker-workshop">Workshop outline →</button>
+                <button type="button" class="add-chip-btn" data-toggle-program="Walker Workshop">+ Add to inquiry</button>
+              </div>
+            </article>
+
+            <article class="workshop-item">
+              <h3>Wheelchair Movement</h3>
+              <p>Strength, circulation and each person’s full range of motion.</p>
+              <div class="workshop-item__footer">
+                <button type="button" class="link-btn" data-open-drawer="wheelchair-movement">Workshop outline →</button>
+                <button type="button" class="add-chip-btn" data-toggle-program="Wheelchair Movement">+ Add to inquiry</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Flexible for your community -->
+        <div class="flexible-strip reveal">
+          <div>
+            <h3>Flexible for your community</h3>
+            <ul class="flexible-list">
+              <li>Weekly classes</li>
+              <li>Specialty workshops</li>
+              <li>Small groups</li>
+              <li>Individual sessions</li>
+            </ul>
+            <p class="flexible-strip__options">
+              Seated, standing, walker and wheelchair options — adapted for physical, cognitive and sensory needs.
+            </p>
+          </div>
+          <p class="care-note">
+            Waking Willow programs support wellness and functional movement and do not replace individualized physical or occupational therapy. Programs for neurological conditions are developed with care teams when appropriate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MEET THE FOUNDER — Stephanie Udell, E-RYT
+         ================================================================ -->
+    <section class="founder-section" id="founder">
+      <div class="container founder-grid">
+        <div class="founder-portrait-wrap reveal">
+          <div class="founder-ring">
+            <img
+              src="assets/stephanie-udell.webp"
+              alt="Stephanie Udell, E-RYT — Founder of Waking Willow Wellness, smiling in a sunlit Colorado meadow"
+              class="founder-portrait"
+              width="320"
+              height="320"
+            />
+          </div>
+          <!-- Decorative willow sprig -->
+          <svg class="founder-sprig" viewBox="0 0 120 74" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 66 C34 46, 70 28, 112 10" stroke="#6E8B5F" stroke-width="1.8" stroke-linecap="round"/>
+            <ellipse cx="38" cy="36" rx="5" ry="13" transform="rotate(-38 38 36)" fill="#7C9A66"/>
+            <ellipse cx="64" cy="42" rx="4.5" ry="12" transform="rotate(42 64 42)" fill="#96AF82"/>
+            <ellipse cx="78" cy="19" rx="4.5" ry="12" transform="rotate(-48 78 19)" fill="#D19A3E" opacity="0.82"/>
+            <ellipse cx="98" cy="28" rx="4" ry="11" transform="rotate(45 98 28)" fill="#6E8B5F"/>
+          </svg>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <p class="eyebrow">Meet the Founder</p>
+          <h2 class="section-title">Stephanie Udell, E-RYT</h2>
+          <p class="founder-subtitle">Educator · Movement Specialist · Yoga Teacher</p>
+
+          <p class="founder-bio">
+            With 30+ years of teaching, Stephanie began in experiential education with the Smithsonian Institution and Discovery Creek Children’s Museum in Washington, D.C., then spent nearly two decades teaching adaptive movement, breathwork and mindfulness to people of every age and ability. She now brings that experience to Colorado.
+          </p>
+
+          <p class="founder-intention">
+            Her intention in every class: honor the person before the limitation.
+          </p>
+
+          <div class="founder-milestones">
+            <div>
+              <span class="milestone-num">30+ Years</span>
+              <span class="milestone-label">Experiential &amp; mindful teaching</span>
+            </div>
+            <div>
+              <span class="milestone-num">Nearly 2 Decades</span>
+              <span class="milestone-label">Adaptive movement, breathwork &amp; yoga</span>
+            </div>
+            <div>
+              <span class="milestone-num">Colorado</span>
+              <span class="milestone-label">Serving IL, AL &amp; Memory Care</span>
+            </div>
+          </div>
+
+          <p class="founder-extra">
+            B.A., Early Childhood Education (SUNY Stony Brook). A guiding favorite quote from Stephanie’s teaching: <em>“The quieter you become, the more you’ll be able to hear.”</em>
+          </p>
+
+          <a href="https://www.instagram.com/stephanieuyoga/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--small" id="founder-ig-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+            </svg>
+            Follow @stephanieuyoga
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TEACHING THEMES & INSTAGRAM INVITATION
+         ================================================================ -->
+    <section class="journal-section" id="reflections">
+      <div class="container">
+        <div class="journal-header reveal">
+          <div>
+            <p class="eyebrow">Practice &amp; Presence</p>
+            <h2 class="section-title" style="margin-bottom: 0.35rem;">Heart notes from the room</h2>
+            <p class="section-lead">Core themes woven through Stephanie’s yoga, breathwork, and adaptive movement teaching.</p>
+          </div>
+          <a href="https://www.instagram.com/stephanieuyoga/" target="_blank" rel="noopener noreferrer" class="link-btn" id="journal-ig-link">
+            Visit @stephanieuyoga on Instagram →
+          </a>
+        </div>
+
+        <div class="journal-grid reveal reveal-delay-1">
+          <article class="journal-card">
+            <svg class="journal-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21c4.5-3.2 7-7 7-11.2C19 6 15.8 3 12 3S5 6 5 9.8C5 14 7.5 17.8 12 21Z"/>
+              <path d="M12 8v10"/>
+            </svg>
+            <h3>Tune in with presence</h3>
+            <p>Guiding every participant to listen kindly to their own body — discovering steadiness, ease, and the body’s capacity to adapt and restore at every stage of life.</p>
+          </article>
+
+          <article class="journal-card">
+            <svg class="journal-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+            </svg>
+            <h3>Music as a doorway</h3>
+            <p>A familiar chorus unlocks rhythm, posture, and conversation before a single instruction is spoken — turning quiet circles into warm, smiling communities.</p>
+          </article>
+
+          <article class="journal-card">
+            <svg class="journal-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <h3>Strength in flexibility</h3>
+            <p>Rooted in compassion like the willow tree, every class balances gentle challenge with deep rest — honoring energy, mood, and the gift of bending together.</p>
+          </article>
+        </div>
+
+        <p class="journal-footnote">
+          Connect with Stephanie on Instagram (<a href="https://www.instagram.com/stephanieuyoga/" target="_blank" rel="noopener noreferrer">@stephanieuyoga</a>) for live updates — selected photos or reels can easily be embedded here anytime.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT & COMMUNITY INQUIRY ("Let's talk about your community.")
+         ================================================================ -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <!-- Left Deep Forest Green panel matching the brochure -->
+          <div class="contact-dark">
+            <div>
+              <p class="eyebrow eyebrow--on-dark">Bring Waking Willow Home</p>
+              <h2>Let’s talk about your community.</h2>
+              <p class="contact-dark__lead">
+                Ask about bringing Waking Willow programs to your residents — from weekly classes to specialty workshops.
+              </p>
+
+              <hr class="contact-divider" />
+
+              <p class="contact-founder-name">Stephanie Udell, E-RYT</p>
+              <p class="contact-founder-role">Founder · Waking Willow Wellness</p>
+
+              <ul class="contact-details">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                  <span>[Phone] <span class="placeholder-pill">Add number</span></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-10 6L2 7"/>
+                  </svg>
+                  <span>[Email] <span class="placeholder-pill">Add email</span></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                  </svg>
+                  <span>[Website] <span class="placeholder-pill">Add domain</span></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                  </svg>
+                  <a href="https://www.instagram.com/stephanieuyoga/" target="_blank" rel="noopener noreferrer">@stephanieuyoga</a>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  <span>Serving Senior Living Communities in Colorado</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-dark__motif">
+              <svg width="32" height="22" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M32 39 C32 25, 32 16, 32 5 C25 14, 24 26, 32 39 Z" fill="#F3DDB0"/>
+                <path d="M30 39 C18 39, 9 32, 4 22 C16 22, 26 28, 30 39 Z" fill="#C9D6BB"/>
+                <path d="M34 39 C46 39, 55 32, 60 22 C48 22, 38 28, 34 39 Z" fill="#C9D6BB"/>
+              </svg>
+              <span>Enrich. Engage. Encourage.</span>
+            </div>
+          </div>
+
+          <!-- Right Warm Cream Inquiry Form -->
+          <div class="contact-form-panel">
+            <h3>Request a Sample Class or Program Guide</h3>
+            <p class="contact-form-panel__sub">Tell us a little about your residents and we’ll draft a thoughtful plan together.</p>
+
+            <form id="inquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="inq-name">Your Name *</label>
+                  <input type="text" id="inq-name" name="name" required placeholder="e.g., Jordan Alvarez" />
+                </div>
+                <div class="form-group">
+                  <label for="inq-community">Community Name *</label>
+                  <input type="text" id="inq-community" name="community" required placeholder="e.g., Meadowbrook Senior Living" />
+                </div>
+                <div class="form-group">
+                  <label for="inq-email">Email or Phone *</label>
+                  <input type="text" id="inq-email" name="contact" required placeholder="name@community.org or (303)..." />
+                </div>
+                <div class="form-group">
+                  <label for="inq-format">Preferred Format</label>
+                  <select id="inq-format" name="format">
+                    <option value="Weekly classes">Weekly classes</option>
+                    <option value="Specialty workshop">Specialty workshop</option>
+                    <option value="Small groups">Small groups</option>
+                    <option value="Individual sessions">Individual sessions</option>
+                    <option value="Not sure yet — let's chat">Not sure yet — let’s chat</option>
+                  </select>
+                </div>
+
+                <fieldset class="form-group form-group--full" style="border: 0; margin: 0; padding: 0;">
+                  <legend>Community Levels Served</legend>
+                  <div class="checkbox-row">
+                    <label class="check-pill"><input type="checkbox" name="level" value="Independent Living" /> Independent Living</label>
+                    <label class="check-pill"><input type="checkbox" name="level" value="Assisted Living" checked /> Assisted Living</label>
+                    <label class="check-pill"><input type="checkbox" name="level" value="Memory Care" /> Memory Care</label>
+                  </div>
+                </fieldset>
+
+                <div class="form-group form-group--full">
+                  <label>Programs You’re Interested In</label>
+                  <div class="selected-programs-box" id="selected-programs-box" aria-live="polite">
+                    <span class="selected-programs-empty">Click “+ Add to inquiry” on any experience above, or describe below.</span>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="inq-message">Notes About Your Residents or Schedule</label>
+                  <textarea id="inq-message" name="message" rows="3" placeholder="Tell us about group sizes, mobility mix, favorite music eras, or ideal days of the week..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary" id="inq-submit-btn">Prepare Inquiry</button>
+                <button type="button" class="btn btn--outline btn--small" id="inq-copy-btn" hidden>Copy Email Draft</button>
+              </div>
+
+              <div class="form-feedback" id="inq-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/waking-willow-logo.webp" alt="Waking Willow Wellness" width="56" height="56" />
+          <div>
+            <p class="footer-brand__name">Waking Willow Wellness</p>
+            <p class="footer-brand__tag">Movement that Moves the Body, Mind and Soul</p>
+          </div>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#promise">Our Promise</a></li>
+          <li><a href="#approach">Whole Soul</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#founder">Founder</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Waking Willow Wellness · Stephanie Udell, E-RYT · Colorado</span>
+        <span>Independent &amp; Assisted Living · Memory Care · Wellness &amp; adaptive movement (not a replacement for PT/OT)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Class Outline Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="class-drawer" id="class-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow" id="drawer-eyebrow" style="margin-bottom: 0.35rem;">Signature Experience</p>
+        <h2 class="drawer-title" id="drawer-title">Class Title</h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="Close class outline">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawer-body">
+      <!-- Filled dynamically by script.js -->
+    </div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn--outline btn--small" id="drawer-toggle-btn">+ Add to Inquiry</button>
+      <a href="#contact" class="btn btn--primary btn--small" id="drawer-inquire-link">Go to Inquiry Form</a>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
